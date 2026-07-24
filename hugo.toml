@@ -1,0 +1,74 @@
+baseurl = "https://marcotondi.github.io/"
+# title = "marcotondi"
+theme = "hugo-coder"
+languagecode = "it"
+defaultcontentlanguage = "it"
+
+[pagination]
+pagerSize = 20
+
+[services]
+
+[caches]
+  [caches.images]
+    dir = ":cacheDir/images"
+
+[markup.highlight]
+style = "github-dark"
+
+[params]
+  author = "Marco Tondi"
+  info = "Solution Architect | Dev | Geek "
+  description = "Marco Tondi's personal website"
+  keywords = "blog,developer,personal"
+  avatarurl = "images/marco.png"
+
+  faviconSVG = "/img/favicon.svg"
+  favicon_32 = "/img/favicon-32x32.png"
+  favicon_16 = "/img/favicon-16x16.png"
+
+  enableTwemoji = true
+
+  colorScheme = "auto"
+  hidecolorschemetoggle = false
+
+  customCSS = ["css/custom.css"]
+  # customSCSS = ["scss/custom.scss"]
+  # customJS = ["js/custom.js"]
+[taxonomies]
+  category = "categories"
+  series = "series"
+  tag = "tags"
+  author = "authors"
+
+# Social links
+[[params.social]]
+  name = "Github"
+  icon = "fa-brands fa-github fa-2x"
+  weight = 1
+  url = "https://github.com/marcotondi/"
+[[params.social]]
+  name = "LinkedIn"
+  icon = "fa-brands fa-linkedin fa-2x"
+  weight = 2
+  url = "https://www.linkedin.com/in/marcotondi/"
+[[params.social]]
+  name = "X.com"
+  icon = "fa-brands fa-x-twitter fa-2x"
+  weight = 3
+  url = "https://x.com/tondimarco/"
+[[params.social]]
+  name = "Telegram"
+  icon = "fa-brands fa-telegram fa-2x"
+  weight = 4
+  url = "https://t.me/marcotondi/"
+
+# Menu links
+#[[menu.main]]
+#  name = "Blog"
+#  weight = 1
+#  url  = "posts/"
+#[[menu.main]]
+#  name = "About"
+#  weight = 2
+#  url = "about/"

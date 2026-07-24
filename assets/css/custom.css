@@ -1,0 +1,24 @@
+body {
+    background-color: #BA372D !important
+}
+
+.gpg-id {
+    font-size: 0.75em;
+    margin-top: 0.5rem;
+}
+
+.gpg-id a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+/* Rimpicciolisce il font solo per i blocchi di codice della classe .gpg-key */
+.gpg-key {
+    font-size: 0.7em;   /* Puoi provare 0.6em o 0.8em per adattarlo */
+    line-height: 1.2;   /* Riduce leggermente l'interlinea per compattare */
+    white-space: pre-wrap; /* Permette l'andare a capo se necessario */
+    word-break: break-all; /* Spezza le righe lunghissime */
+    max-height: 500px;   /* Opzionale: limita l'altezza con scroll */
+    overflow-y: auto;    /* Opzionale: aggiunge lo scroll verticale */
+}
